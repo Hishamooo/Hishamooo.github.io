@@ -21,14 +21,6 @@
             <i class="fas fa-arrow-down" aria-hidden="true"></i>
           </a>
           <a
-            :href="hero.actions.cv.href"
-            download
-            class="btn btn-outline"
-          >
-            <i class="fas fa-download" aria-hidden="true"></i>
-            {{ hero.actions.cv.label }}
-          </a>
-          <a
             href="#contact"
             class="btn btn-outline"
             @click.prevent="$emit('scrollTo', 'contact')"
@@ -66,11 +58,18 @@
           </div>
           <div class="hero-card-row">
             <span class="hero-card-label">Focus</span>
-            <span class="hero-card-value">Software Development</span>
+            <span class="hero-card-value">Full-stack &amp; AI products</span>
           </div>
           <div class="hero-card-row">
             <span class="hero-card-label">Experience</span>
             <span class="hero-card-value">7+ years</span>
+          </div>
+          <div class="hero-card-row">
+            <span class="hero-card-label">AI work</span>
+            <span class="hero-card-value ai">
+              <i class="fas fa-magic" aria-hidden="true"></i>
+              LLM · RAG · Tool calling
+            </span>
           </div>
           <hr class="hero-card-divider" />
           <div class="hero-tech-stack">
@@ -98,7 +97,7 @@ export default {
     return {
       hero: info.hero,
       links: info.links,
-      techHighlights: ['Vue.js', 'Nuxt.js', 'TypeScript', 'Directus', 'LLM/RAG'],
+      techHighlights: ['TypeScript', 'Vue / Nuxt', 'Directus', 'PostgreSQL', 'LLM / RAG', 'Claude Code'],
     }
   },
 }
@@ -311,13 +310,21 @@ export default {
   background-color: rgba(52, 211, 153, 0.1);
 }
 
+.hero-card-value.ai i {
+  color: var(--color-accent);
+}
+
 .hero-card-divider {
   border: none;
   border-top: 1px solid var(--color-border);
   margin: 16px 0;
 }
 
-.dark-mode .hero-card-divider {
+.dark-mode .hero-card-value.ai i {
+  color: var(--color-accent);
+}
+
+.hero-card-divider {
   border-top-color: var(--color-dark-border);
 }
 

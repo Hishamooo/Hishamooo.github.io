@@ -4,7 +4,7 @@
       <div class="contact-content" data-aos="fade-up">
         <h2 id="contact-heading" class="section-heading">Let's build something useful</h2>
         <p class="contact-intro">
-          I'm open to Software Developer, Frontend, Full-Stack and selected Software Engineer in Test opportunities in Spain and across Europe.
+          I'm open to Software Engineer and Full-Stack roles, especially on products with AI and LLM features, in Spain and across Europe.
         </p>
 
         <div class="contact-actions">
@@ -23,14 +23,6 @@
           >
             <i class="fab fa-linkedin-in" aria-hidden="true"></i>
             LinkedIn
-          </a>
-          <a
-            href="/assets/documents/cv-frontend.pdf"
-            download
-            class="btn btn-outline"
-          >
-            <i class="fas fa-download" aria-hidden="true"></i>
-            Download CV
           </a>
         </div>
 

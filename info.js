@@ -11,13 +11,12 @@ let info = {
 
   // Hero section
   hero: {
-    eyebrow: "Software Developer @ SEDIDOC · Madrid, Spain",
+    eyebrow: "Full-Stack Software Engineer · Madrid, Spain",
     heading: "Building complex SaaS products and AI-enabled user experiences",
     description:
-      "I specialise in Vue.js, Nuxt.js and TypeScript, with full-stack experience across Directus, Laravel, REST APIs and relational databases. At SEDIDOC I work on SEDIWORK, a healthcare SaaS platform for hospital workforce and rotation planning, spanning complex frontend workflows, application architecture, backend integrations, automated testing and an LLM-powered assistant built on structured application context and Retrieval-Augmented Generation.",
+      "I specialise in Vue.js, Nuxt.js and TypeScript, with full-stack experience across Directus, Laravel, REST APIs and relational databases. At SEDIDOC I work on SEDIWORK, a healthcare SaaS platform for hospital workforce and rotation planning, building end to end across complex planning workflows, backend services, automated testing and an LLM-powered planning assistant grounded in live application context through Retrieval-Augmented Generation and tool calling.",
     actions: {
       primary: { label: "View featured work", anchor: "portfolio" },
-      cv: { label: "Download CV", href: "/assets/documents/cv-frontend.pdf" },
       contact: { label: "Contact me", anchor: "contact" }
     }
   },
@@ -34,12 +33,13 @@ let info = {
   },
 
   about: {
-    text: "I'm a Software Developer based in Madrid, Spain, with 7+ years of experience building production web and mobile applications for international teams. I specialise in Vue.js, Nuxt.js and TypeScript, with full-stack experience across Directus, Laravel, REST APIs and relational databases. At SEDIDOC I work on SEDIWORK, a healthcare SaaS platform for hospital workforce and rotation planning — spanning complex frontend workflows, application architecture, backend integrations, automated testing and an LLM-powered assistant using structured application context and Retrieval-Augmented Generation (RAG). I also work with Angular, Flutter, Firebase, Stripe, Cypress, Vitest, Docker, CI/CD and WordPress, and contribute regularly through code reviews and technical discussions. I enjoy solving complex product problems, improving architecture and building reliable user experiences from idea to production.",
+    text: "I'm a Full-Stack Software Engineer based in Madrid, Spain, with 7+ years of experience building production web and mobile applications for international teams. I specialise in Vue.js, Nuxt.js and TypeScript, with full-stack experience across Directus, Laravel, REST APIs and relational databases. At SEDIDOC I work on SEDIWORK, a healthcare SaaS platform for hospital workforce and rotation planning — spanning complex planning workflows, application architecture, backend integrations, automated testing and an LLM-powered assistant using structured application context and Retrieval-Augmented Generation (RAG). I use AI-assisted development tools such as Claude Code and Cursor every day, and also work with Angular, Flutter, Firebase, Stripe, Cypress, Vitest, Docker, CI/CD and WordPress, and contribute regularly through code reviews and technical discussions. I enjoy solving complex product problems, improving architecture and building reliable user experiences from idea to production.",
     facts: [
       "Based in Madrid, Spain",
       "7+ years of professional experience",
       "International remote-team experience",
-      "Frontend specialist with full-stack capability",
+      "Full-stack engineer building AI-enabled products",
+      "Daily AI-assisted workflow with Claude Code and Cursor",
       "Open to opportunities in Spain and Europe"
     ]
   },
@@ -73,7 +73,7 @@ let info = {
       name: "SEDIDOC GmbH",
       place: "Germany — Remote",
       date: "June 2022 – Present",
-      position: "Software Developer",
+      position: "Full-Stack Developer",
       description:
         "Develop and maintain SEDIWORK, a healthcare SaaS platform for hospital workforce and rotation planning, including an integrated LLM-powered assistant and complex scheduling and organisational workflows.",
       bullets: [
@@ -96,7 +96,7 @@ let info = {
         "Developed an AI-powered meal-planning mobile application delivering personalised recipe and meal experiences.",
       bullets: [
         "Developed a Flutter mobile application for AI-powered meal planning and recipe experiences, with a strong focus on onboarding, animation and responsive mobile UX",
-        "Integrated frontend flows with AI services, Firebase authentication, real-time data and REST APIs to deliver personalised and dynamic content",
+        "Integrated the app with AI services, Firebase authentication, real-time data and REST APIs to deliver personalised and dynamic content",
         "Implemented and maintained subscription and payment workflows using Stripe and mobile in-app purchases",
         "Worked across application architecture, UI development and third-party service integrations to deliver production-ready mobile features"
       ],
@@ -155,18 +155,18 @@ let info = {
 
   skills: [
     {
-      title: "Frontend",
-      info: ["Vue.js", "Vue 3", "Nuxt.js", "TypeScript", "JavaScript", "Vuetify", "Pinia", "Angular", "HTML5", "CSS3", "SCSS", "Tailwind CSS"],
-      icon: "fas fa-laptop-code"
-    },
-    {
       title: "Backend & Data",
       info: ["Directus", "Node.js", "PHP", "Laravel", "REST APIs", "PostgreSQL", "MySQL", "Firebase"],
       icon: "fas fa-server"
     },
     {
+      title: "Frontend",
+      info: ["Vue.js", "Vue 3", "Nuxt.js", "TypeScript", "JavaScript", "Vuetify", "Pinia", "Angular", "HTML5", "CSS3", "SCSS", "Tailwind CSS"],
+      icon: "fas fa-laptop-code"
+    },
+    {
       title: "AI & Developer Tools",
-      info: ["LLM integration", "Retrieval-augmented generation", "Context engineering", "Prompt design", "Claude Code", "AI-assisted development"],
+      info: ["LLM integration", "Retrieval-augmented generation", "Context engineering", "Prompt design", "Tool calling", "Claude Code", "Cursor", "AI-assisted development"],
       icon: "fas fa-brain"
     },
     {
@@ -188,9 +188,9 @@ let info = {
       name: "SEDIWORK",
       tagline: "Healthcare SaaS platform for hospital workforce and rotation planning",
       description:
-        "Healthcare SaaS platform that plans the rotations and daily shifts of doctors in training across hospitals. I work mainly on the planning screens in Vue 3, Nuxt and Vuetify: the rotation timeline, the staffing board and the daily shift plan. Over time I took on full-stack work as well: backend extensions, shared TypeScript logic and the AI planning assistant.",
-      roleLabel: "Frontend-focused Software Engineer",
-      role: "Software Engineer (frontend focus)",
+        "Healthcare SaaS platform that plans the rotations and daily shifts of doctors in training across hospitals. I work across the full stack: the planning screens in Vue 3, Nuxt and Vuetify (rotation timeline, staffing board, daily shift plan), the Directus backend extensions and shared TypeScript logic behind them, and the AI planning assistant.",
+      roleLabel: "Full-Stack Software Engineer",
+      role: "Full-Stack Software Engineer",
       company: "SEDIDOC GmbH",
       date: "June 2022 – Present",
       technologies: ["Vue 3", "Nuxt.js", "TypeScript", "Vuetify", "Pinia", "Cypress", "Vitest", "Directus", "PostgreSQL", "LLM / RAG", "Docker"],
@@ -288,7 +288,7 @@ let info = {
       technologies: ["Flutter", "Dart", "Firebase", "REST APIs", "Stripe", "In-app purchases"],
       contributions: [
         "Developed a Flutter mobile application for AI-powered meal planning and recipe experiences, with a strong focus on onboarding, animation and responsive mobile UX",
-        "Integrated frontend flows with AI services, Firebase authentication, real-time data and REST APIs to deliver personalised and dynamic content",
+        "Integrated the app with AI services, Firebase authentication, real-time data and REST APIs to deliver personalised and dynamic content",
         "Implemented and maintained subscription and payment workflows using Stripe and mobile in-app purchases",
         "Worked across application architecture, UI development and third-party service integrations to deliver production-ready mobile features"
       ],
@@ -370,7 +370,7 @@ let info = {
       tagline: "Earlier version of the SEDIWORK healthcare platform with chat, OTP, Stripe payments and webhooks.",
       description:
         "The first version of SEDIWORK, a healthcare SaaS platform for hospital workforce planning. This version introduced core communication, payment and security features that formed the foundation for the platform.",
-      role: "Software Developer",
+      role: "Full-Stack Developer",
       company: "SEDIDOC GmbH",
       date: "2022 – 2023",
       technologies: ["Vue", "Vuetify", "Vuex", "Nuxt.js", "Directus", "Cypress"],

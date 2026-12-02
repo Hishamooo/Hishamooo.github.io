@@ -32,15 +32,6 @@
         >
           <i class="fab fa-linkedin-in" aria-hidden="true"></i>
         </a>
-        <a
-          href="/assets/documents/cv-frontend.pdf"
-          download
-          class="btn btn-primary btn-sm cv-btn"
-          aria-label="Download CV as PDF"
-        >
-          <i class="fas fa-download" aria-hidden="true"></i>
-          Download CV
-        </a>
         <button
           class="icon-btn theme-toggle"
           @click="toggleDark"
@@ -87,15 +78,6 @@
           </li>
         </ul>
         <div class="mobile-menu-actions">
-          <a
-            href="/assets/documents/cv-frontend.pdf"
-            download
-            class="btn btn-primary"
-            @click="menuOpen = false"
-          >
-            <i class="fas fa-download" aria-hidden="true"></i>
-            Download CV
-          </a>
           <div class="mobile-icon-row">
             <a href="https://www.linkedin.com/in/hisham-al-hafez/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn (opens in new tab)">
               <i class="fab fa-linkedin-in" aria-hidden="true"></i>
@@ -323,12 +305,6 @@ export default {
 .dark-mode .icon-btn:hover {
   color: var(--color-dark-text-primary);
   background-color: rgba(255,255,255,0.08);
-}
-
-.cv-btn {
-  margin-left: 4px;
-  height: 36px;
-  white-space: nowrap;
 }
 
 /* Mobile Menu Button */
