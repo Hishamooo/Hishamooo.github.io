@@ -4,7 +4,7 @@
       <div class="contact-content" data-aos="fade-up">
         <h2 id="contact-heading" class="section-heading">Let's build something useful</h2>
         <p class="contact-intro">
-          I'm open to Software Engineer and Full-Stack roles, especially on products with AI and LLM features, in Spain and across Europe.
+          The best way to reach me is by email or LinkedIn.
         </p>
 
         <div class="contact-actions">
