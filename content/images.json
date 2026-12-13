@@ -1,0 +1,98 @@
+{
+  "advisecampus/eight": {
+    "width": 1912,
+    "height": 932
+  },
+  "advisecampus/five": {
+    "width": 1905,
+    "height": 934
+  },
+  "advisecampus/four": {
+    "width": 1917,
+    "height": 933
+  },
+  "advisecampus/nine": {
+    "width": 1912,
+    "height": 898
+  },
+  "advisecampus/one": {
+    "width": 1880,
+    "height": 896
+  },
+  "advisecampus/seven": {
+    "width": 1912,
+    "height": 950
+  },
+  "advisecampus/six": {
+    "width": 1912,
+    "height": 950
+  },
+  "advisecampus/three": {
+    "width": 1917,
+    "height": 845
+  },
+  "advisecampus/two": {
+    "width": 1918,
+    "height": 931
+  },
+  "dishify/five": {
+    "width": 2578,
+    "height": 1592
+  },
+  "dishify/four": {
+    "width": 2578,
+    "height": 1592
+  },
+  "dishify/one": {
+    "width": 2578,
+    "height": 1592
+  },
+  "dishify/six": {
+    "width": 2578,
+    "height": 1592
+  },
+  "dishify/three": {
+    "width": 2578,
+    "height": 1592
+  },
+  "dishify/two": {
+    "width": 2578,
+    "height": 1592
+  },
+  "leadersinhealth/five": {
+    "width": 1890,
+    "height": 889
+  },
+  "leadersinhealth/four": {
+    "width": 1882,
+    "height": 880
+  },
+  "leadersinhealth/one": {
+    "width": 1901,
+    "height": 835
+  },
+  "leadersinhealth/three": {
+    "width": 1898,
+    "height": 893
+  },
+  "leadersinhealth/two": {
+    "width": 1895,
+    "height": 924
+  },
+  "tasks-management/one": {
+    "width": 1916,
+    "height": 968
+  },
+  "tasks-management/three": {
+    "width": 1916,
+    "height": 968
+  },
+  "tasks-management/two": {
+    "width": 1916,
+    "height": 968
+  },
+  "usta/one": {
+    "width": 1280,
+    "height": 1259
+  }
+}
