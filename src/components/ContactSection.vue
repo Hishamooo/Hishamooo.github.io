@@ -31,10 +31,6 @@
             <i class="fas fa-envelope" aria-hidden="true"></i>
             <span>hisham.hafez96@outlook.com</span>
           </a>
-          <a href="tel:+34679288907" class="contact-detail-item">
-            <i class="fas fa-phone" aria-hidden="true"></i>
-            <span>+34 679 288 907</span>
-          </a>
           <div class="contact-detail-item contact-detail-item--static">
             <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
             <span>Madrid, Spain</span>

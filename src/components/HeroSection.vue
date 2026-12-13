@@ -46,10 +46,6 @@
       <div class="hero-visual" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100" aria-hidden="true">
         <div class="hero-card">
           <div class="hero-card-row">
-            <span class="hero-card-label">Status</span>
-            <span class="hero-card-value available">Open to opportunities</span>
-          </div>
-          <div class="hero-card-row">
             <span class="hero-card-label">Based in</span>
             <span class="hero-card-value">
               <i class="fas fa-map-marker-alt" aria-hidden="true"></i>

@@ -28,7 +28,6 @@ let info = {
 
   contact: {
     email: "hisham.hafez96@outlook.com",
-    phone: "+34 679 288 907",
     location: "Madrid, Spain"
   },
 
@@ -39,8 +38,7 @@ let info = {
       "7+ years of professional experience",
       "International remote-team experience",
       "Full-stack engineer building AI-enabled products",
-      "Daily AI-assisted workflow with Claude Code and Cursor",
-      "Open to opportunities in Spain and Europe"
+      "Daily AI-assisted workflow with Claude Code and Cursor"
     ]
   },
 
