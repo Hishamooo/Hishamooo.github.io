@@ -37,14 +37,14 @@
 
             <p class="experience-description">{{ job.description }}</p>
 
-            <ul class="experience-bullets" aria-label="Responsibilities and achievements">
+            <ul v-if="job.bullets.length" class="experience-bullets" aria-label="Responsibilities and achievements">
               <li v-for="bullet in job.bullets" :key="bullet">
                 <span class="bullet-dot" aria-hidden="true"></span>
                 {{ bullet }}
               </li>
             </ul>
 
-            <div class="experience-skills">
+            <div v-if="job.skills.length" class="experience-skills">
               <span class="tag" v-for="skill in job.skills" :key="skill">{{ skill }}</span>
             </div>
           </div>

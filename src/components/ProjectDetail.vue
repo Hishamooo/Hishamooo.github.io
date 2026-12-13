@@ -206,7 +206,7 @@ export default {
   },
   computed: {
     allProjects() {
-      return [...(info.featuredProjects || []), ...(info.additionalProjects || [])]
+      return [...(info.featuredProjects || []), ...(info.additionalProjects || [])].filter(p => p.caseStudy !== false)
     },
     visibleScreenshots() {
       if (!this.project || !this.project.pictures) return []

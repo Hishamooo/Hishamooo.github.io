@@ -16,7 +16,11 @@
         >
           <!-- Screenshot -->
           <div class="featured-screenshot">
-            <div class="screenshot-container">
+            <div v-if="!project.cover && !project.pictures.length" class="screenshot-container screenshot-placeholder">
+              <span class="placeholder-name">{{ project.name }}</span>
+              <span class="placeholder-tagline">{{ project.tagline }}</span>
+            </div>
+            <div v-else class="screenshot-container">
               <img
                 :src="(project.cover || project.pictures[0]).img"
                 :alt="(project.cover || project.pictures[0]).alt"
@@ -36,7 +40,7 @@
             <h3 class="featured-title">{{ project.name }}</h3>
             <p class="featured-description">{{ project.description }}</p>
 
-            <ul class="featured-contributions" aria-label="Key contributions">
+            <ul v-if="project.contributions.length" class="featured-contributions" aria-label="Key contributions">
               <li v-for="c in project.contributions" :key="c">
                 <i class="fas fa-check-circle contribution-icon" aria-hidden="true"></i>
                 {{ c }}
@@ -47,8 +51,9 @@
               <span class="tag" v-for="tech in project.technologies" :key="tech">{{ tech }}</span>
             </div>
 
-            <div class="featured-actions">
+            <div v-if="project.caseStudy !== false || project.visit" class="featured-actions">
               <router-link
+                v-if="project.caseStudy !== false"
                 :to="'/projects/' + project.slug"
                 class="btn btn-primary btn-sm"
               >
@@ -242,5 +247,31 @@ export default {
   .featured-actions {
     flex-direction: column;
   }
+}
+
+.screenshot-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  text-align: center;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+}
+
+.placeholder-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.02em;
+}
+
+.placeholder-tagline {
+  max-width: 360px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 </style>

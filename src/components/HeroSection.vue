@@ -13,32 +13,22 @@
 
         <div class="hero-actions">
           <a
-            href="#portfolio"
-            class="btn btn-primary"
-            @click.prevent="$emit('scrollTo', 'portfolio')"
-          >
-            {{ hero.actions.primary.label }}
-            <i class="fas fa-arrow-down" aria-hidden="true"></i>
-          </a>
-          <a
-            href="#contact"
-            class="btn btn-outline"
-            @click.prevent="$emit('scrollTo', 'contact')"
-          >
-            {{ hero.actions.contact.label }}
-          </a>
-        </div>
-
-        <div class="hero-social">
-          <a
             :href="links.linkedin"
             target="_blank"
             rel="noopener noreferrer"
-            class="social-link"
+            class="btn btn-primary"
             aria-label="LinkedIn profile (opens in new tab)"
           >
             <i class="fab fa-linkedin-in" aria-hidden="true"></i>
             LinkedIn
+          </a>
+          <a :href="'mailto:' + email" class="btn btn-outline">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+            Email
+          </a>
+          <a :href="hero.cv.href" download class="btn btn-outline">
+            <i class="fas fa-download" aria-hidden="true"></i>
+            {{ hero.cv.label }}
           </a>
         </div>
       </div>
@@ -93,6 +83,7 @@ export default {
     return {
       hero: info.hero,
       links: info.links,
+      email: info.contact.email,
       techHighlights: ['TypeScript', 'Vue / Nuxt', 'Directus', 'PostgreSQL', 'LLM / RAG', 'Claude Code'],
     }
   },
