@@ -17,7 +17,7 @@
           <span
             class="home-title"
             :class="{ pgray: !nightMode, 'text-light': nightMode }"
-            >Hi I'm Hisham</span
+            >Hi I'm Alper Altay</span
           >
           <div>
             <p v-html="description"></p>

@@ -179,7 +179,7 @@
 
       <footer class="detail-footer">
         <div class="container">
-          <p>© {{ currentYear }} Hisham Al Hafez</p>
+          <p>© {{ currentYear }} Alper Altay</p>
         </div>
       </footer>
     </template>
@@ -232,9 +232,9 @@ export default {
       this.project = this.allProjects.find(p => p.slug === slug) || null
       this.loading = false
       if (this.project) {
-        document.title = this.project.name + ' — Hisham Al Hafez'
+        document.title = this.project.name + ' — Alper Altay'
       } else {
-        document.title = 'Project not found — Hisham Al Hafez'
+        document.title = 'Project not found — Alper Altay'
       }
     },
     toggleDark() {

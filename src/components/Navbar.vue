@@ -64,7 +64,7 @@
               <a
                 class="nav-link"
                 target="_blank"
-                href="https://www.linkedin.com/in/hisham-al-hafez/"
+                href="https://www.linkedin.com/in/alperaltay/"
                 :class="{ 'text-light': nightMode }"
                 >Linkedin</a
               >

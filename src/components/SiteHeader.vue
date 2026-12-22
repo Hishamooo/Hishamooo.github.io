@@ -2,8 +2,8 @@
   <header class="site-header" :class="{ scrolled, 'dark-mode': darkMode }" role="banner">
     <div class="container header-inner">
       <!-- Logo / Brand -->
-      <a href="/" class="brand" @click.prevent="$emit('scrollTo', 'home')" aria-label="Hisham Al Hafez — go to top">
-        <span class="brand-name">Hisham</span>
+      <a href="/" class="brand" @click.prevent="$emit('scrollTo', 'home')" aria-label="Alper Altay — go to top">
+        <span class="brand-name">Alper Altay</span>
       </a>
 
       <!-- Desktop Navigation -->
@@ -23,7 +23,7 @@
       <!-- Desktop Actions -->
       <div class="header-actions" aria-label="External links and actions">
         <a
-          href="https://www.linkedin.com/in/hisham-al-hafez/"
+          href="https://www.linkedin.com/in/alperaltay/"
           target="_blank"
           rel="noopener noreferrer"
           class="icon-btn"
@@ -79,7 +79,7 @@
         </ul>
         <div class="mobile-menu-actions">
           <div class="mobile-icon-row">
-            <a href="https://www.linkedin.com/in/hisham-al-hafez/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn (opens in new tab)">
+            <a href="https://www.linkedin.com/in/alperaltay/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn (opens in new tab)">
               <i class="fab fa-linkedin-in" aria-hidden="true"></i>
             </a>
             <button class="icon-btn" @click="toggleDark" :aria-label="darkMode ? 'Switch to light mode' : 'Switch to dark mode'">

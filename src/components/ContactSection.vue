@@ -16,7 +16,7 @@
             Email me
           </a>
           <a
-            href="https://www.linkedin.com/in/hisham-al-hafez/"
+            href="https://www.linkedin.com/in/alperaltay/"
             target="_blank"
             rel="noopener noreferrer"
             class="btn btn-outline"

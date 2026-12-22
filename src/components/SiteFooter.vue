@@ -2,7 +2,7 @@
   <footer class="site-footer" :class="{ 'dark-mode': darkMode }" role="contentinfo">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <span class="brand-name">Hisham Al Hafez</span>
+        <span class="brand-name">Alper Altay</span>
         <p class="footer-tagline">Full-Stack Software Engineer · Madrid, Spain</p>
       </div>
 
@@ -16,7 +16,7 @@
 
       <div class="footer-social">
         <a
-          href="https://www.linkedin.com/in/hisham-al-hafez/"
+          href="https://www.linkedin.com/in/alperaltay/"
           target="_blank"
           rel="noopener noreferrer"
           class="social-icon-btn"
@@ -27,7 +27,7 @@
         <a
           href="mailto:hisham.hafez96@outlook.com"
           class="social-icon-btn"
-          aria-label="Email Hisham Al Hafez"
+          aria-label="Email Alper Altay"
         >
           <i class="fas fa-envelope" aria-hidden="true"></i>
         </a>
@@ -36,7 +36,7 @@
 
     <div class="footer-bottom">
       <div class="container">
-        <p>© {{ currentYear }} Hisham Al Hafez</p>
+        <p>© {{ currentYear }} Alper Altay</p>
       </div>
     </div>
   </footer>

@@ -44,7 +44,7 @@
         <div class="profile-wrap" v-if="picture">
           <img
             :src="picture"
-            alt="Hisham Al Hafez — Full-Stack Software Engineer"
+            alt="Alper Altay — Full-Stack Software Engineer"
             class="profile-img"
             width="200"
             height="200"

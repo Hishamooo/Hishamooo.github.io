@@ -1,6 +1,6 @@
 let info = {
-  name: "Hisham Al Hafez",
-  logo_name: "Hisham",
+  name: "Alper Altay",
+  logo_name: "Alper Altay",
   flat_picture: require("./src/assets/profile.jpg"),
   config: {
     use_cookies: true,
@@ -12,13 +12,13 @@ let info = {
   // Hero section
   hero: {
     eyebrow: "Madrid, Spain",
-    heading: "Hisham Al Hafez",
+    heading: "Alper Altay",
     description: "Full-Stack Software Engineer | Vue.js · Nuxt · TypeScript · AI/LLM features",
-    cv: { label: "Download CV", href: "/Hisham-Al-Hafez-CV.pdf" }
+    cv: { label: "Download CV", href: "/Alper-Altay-CV.pdf" }
   },
 
   links: {
-    linkedin: "https://www.linkedin.com/in/hisham-al-hafez/",
+    linkedin: "https://www.linkedin.com/in/alperaltay/",
     github: "https://github.com/Hishamooo"
   },
 
