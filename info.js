@@ -62,8 +62,7 @@ let info = {
   ],
 
   languages: [
-    { name: "English", level: "Full professional proficiency" },
-    { name: "Turkish", level: "Intermediate, B1" }
+    { name: "English", level: "Full professional proficiency" }
   ],
 
   experience: [
