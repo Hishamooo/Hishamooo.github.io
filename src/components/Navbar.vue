@@ -73,7 +73,7 @@
               <a
                 class="nav-link"
                 target="_blank"
-                href="mailto:hisham.hafez96@outlook.com"
+                href="mailto:alperaltay097@gmail.com"
                 :class="{ 'text-light': nightMode }"
               >
                 <i class="fas fa-envelope"></i>

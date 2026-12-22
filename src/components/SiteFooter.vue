@@ -25,7 +25,7 @@
           <i class="fab fa-linkedin-in" aria-hidden="true"></i>
         </a>
         <a
-          href="mailto:hisham.hafez96@outlook.com"
+          href="mailto:alperaltay097@gmail.com"
           class="social-icon-btn"
           aria-label="Email Alper Altay"
         >

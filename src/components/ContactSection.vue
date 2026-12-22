@@ -9,7 +9,7 @@
 
         <div class="contact-actions">
           <a
-            href="mailto:hisham.hafez96@outlook.com"
+            href="mailto:alperaltay097@gmail.com"
             class="btn btn-primary"
           >
             <i class="fas fa-envelope" aria-hidden="true"></i>
@@ -27,9 +27,9 @@
         </div>
 
         <div class="contact-details">
-          <a href="mailto:hisham.hafez96@outlook.com" class="contact-detail-item">
+          <a href="mailto:alperaltay097@gmail.com" class="contact-detail-item">
             <i class="fas fa-envelope" aria-hidden="true"></i>
-            <span>hisham.hafez96@outlook.com</span>
+            <span>alperaltay097@gmail.com</span>
           </a>
           <div class="contact-detail-item contact-detail-item--static">
             <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
